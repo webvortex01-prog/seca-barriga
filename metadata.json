@@ -1,0 +1,6 @@
+{
+  "name": "S.O.S. Seca Barriga - Landing Page",
+  "description": "Página de vendas mobile-first de alta conversão para o e-book S.O.S. Seca Barriga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
